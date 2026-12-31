@@ -1,0 +1,315 @@
+{
+  "site": {
+    "name": "Arnav Patil",
+    "copyright": "Arnav Patil © 2026 | All Rights Reserved",
+    "tagline": "Built with ❤️ for coaches across India"
+  },
+
+  "navbar": {
+    "logoInitials": "AP",
+    "logoName": "Arnav",
+    "logoHighlight": "Patil",
+    "cta": "Join the Masterclass →"
+  },
+
+  "hero": {
+    "badge": "LIVE SESSION",
+    "heading": "Jewellers Masterclass",
+    "subtext": "Unlock Proven Systems & Strategies to autopilot & grow Your Business",
+    "founderImage": "https://cdn.jsdelivr.net/gh/richsyssol/website-assets@main/mr_arnav_patil_sir.png",
+    "founderName": "Arnav Patil",
+    "founderTitle": "India's Leading Business Strategist",
+    "countdownLabel": "Next session in",
+    "socialProof": "Your Business Transformation is awaiting in this Powerful Masterclass !",
+    "cta": "Register Now for just Rs. 99/-"
+  },
+
+  "sessionDetails": {
+    "items": [
+      { "icon": "Calendar", "label": "DATE",     "value": "7th June 2026", "sub": "Sunday",      "accent": false },
+      { "icon": "Clock",    "label": "TIME",     "value": "10 AM – 2 PM", "sub": "",            "accent": false },
+      { "icon": "Globe",    "label": "LANGUAGE", "value": "मराठी",        "sub": "",            "accent": false },
+      { "icon": "Timer",    "label": "DURATION", "value": "4 Hours",      "sub": "",            "accent": false }
+    ]
+  },
+
+  "comparison": {
+    "heading": "This Is NOT a Regular Seminar",
+    "subtext": "Here's exactly what makes the Jewellers Masterclass radically different:",
+    "webinar": {
+      "label": "What others do",
+      "items": [
+        "Generic content — same slides for everyone",
+        "Ends with a 30-minute sales pitch",
+        "2–3 hours of theory with zero actionable output",
+        "You leave motivated but still confused",
+        "No industry-specific strategies",
+        "You do nothing different after watching"
+      ]
+    },
+    "sprint": {
+      "label": "What you get here",
+      "items": [
+        "Jewellery-specific proven business strategies",
+        "Zero pitch — 100% pure value delivery",
+        "4 hours of actionable, implementable learning",
+        "You leave with a clear roadmap to grow your business",
+        "Industry-tested 5P formula for jewellers",
+        "Real clarity + a plan you start the very next day"
+      ]
+    }
+  },
+
+  "blueprintSteps": {
+    "heading": "Your Complete Business Blueprint in",   
+    "headingHighlight": "45 Minutes",
+    "bonus": "",
+    "steps": [
+      {
+        "num": "01",
+        "emoji": "🎯",
+        "title": "Identify Growth Areas",
+        "desc": "Discover 3 high-impact opportunities in your business"
+      },
+      {
+        "num": "02",
+        "emoji": "👤",
+        "title": "Build Your Sales System",
+        "desc": "Create a proven framework to attract premium customers"
+      },
+      {
+        "num": "03",
+        "emoji": "📚",
+        "title": "Team & Operations",
+        "desc": "Build a self-driven team with clear SOPs"
+      },
+      {
+        "num": "04",
+        "emoji": "🗺️",
+        "title": "Get Your Growth Roadmap",
+        "desc": "Receive a personalized business expansion plan"
+      }
+    ]
+  },
+
+  "mathSection": {
+    "heading": "The Math That",
+    "headingHighlight": "Changes Everything",
+    "equations": [
+      {
+        "tag": "01",
+        "model": "Course Coaching Model",
+        "left":   { "value": "20", "label": "Students" },
+        "right":  { "value": "₹5,000",  "label": "per Student" },
+        "result": { "value": "₹1,00,000", "label": "Monthly Revenue" }
+      },
+      {
+        "tag": "02",
+        "model": "Group Coaching Model",
+        "left":   { "value": "5",  "label": "Clients" },
+        "right":  { "value": "₹15,000", "label": "per Client / month" },
+        "result": { "value": "₹75,000", "label": "Monthly Revenue" }
+      },
+      {
+        "tag": "03",
+        "model": "1-on-1 Premium Coaching",
+        "left":   { "value": "3",  "label": "Premium Clients" },
+        "right":  { "value": "₹25,000", "label": "per Client / month" },
+        "result": { "value": "₹75,000", "label": "Monthly Revenue" }
+      }
+    ]
+  },
+
+  "testimonials": {
+    "heading": "Real People. Real Results.",
+    "footerNote": "With the Proven 5P formula of Arnav Sir business owner have achieved significant results in  there businesses.",
+    "coaches": [
+      { "image": "/awards/awards_08.webp", "name": "Ms .Bhumika Bagul",    "role": "Aspiring New Age Jewellery Business Owner", "result": "Got the confidence to lauch her own jewellery Business brand during the batch" },
+      { "image": "/awards/awards_09.webp", "name": "Mr. Avinash Kharote",    "role": "Jewellery Business Owner", "result": "Team performance increased by 5X" },
+      { "image": "/awards/awards_06.webp", "name": "Mr. Milind Dandgawhal", "role": "Jewellery Business Owner", "result": "3X Growth in 3 Months" }
+    ]
+  },
+
+  "textTestimonials": {
+    "heading": "What Our",
+    "headingHighlight": "Clients Say",
+    "items": [
+      { "name": "Mr. Aakash Maid",            "location": "Mumbai", "initials": "AM", "text": "The changes expected with time, which we should make in ourselves and our business, I understood from this masterclass." },
+      { "name": "Ms. Divya Choudhari",         "location": "",       "initials": "DC", "text": "Connecting with Arnav Sir was the best decision of my life. I am so excited to launch my new jewellery brand after attending Arnav Sir's Masterclass. Thank You Arnav Sir!" },
+      { "name": "Mr. Akshay Shahane",          "location": "Thane",  "initials": "AS", "text": "I've attended many programs, but this is the first specific jewellery business program I attended and it's been my best experience so far. Very practical and reality-based. One of the best investments of time and money." },
+      { "name": "Mr. Sai Kharote",             "location": "Nagpur", "initials": "SK", "text": "The confidence that was lost somewhere has awakened again. I learned today that there is a lot of potential in your business and you should use it properly to grow your brand." },
+      { "name": "Jewellers Masterclass Batch", "location": "",       "initials": "JM", "text": "We took our generational jewellery business to automation with Arnav Sir. Sales doubled and the confidence to grow our brand increased significantly." }
+    ]
+  },
+
+  "eligibility": {
+    "heading": "This Masterclass is for you if ...",
+    "joinLabel": "Join if you are…",
+    "forYou": [
+      "You are struggling to grow your monthly sales in the showroom. ",  
+      "You have a team, but the team does not perform well.",
+      "You do marketing, but there are no good returns.",
+      "You want to automate your business, but you don't know how.",
+      "You want to enjoy your life, but the daily firefighting of showroom work does not allow you to do that.",
+      "You have to do all the tasks of the showroom yourself."
+    ],
+    "notYet": [
+      "You're looking for a get-rich-quick shortcut",
+      "You have zero interest in teaching or coaching others",
+      "You won't show up for a live 30-minute session"
+    ]
+  },
+
+  "valueProposition": {
+    "heading": "This Masterclass Is Worth ₹10,000. It's Just ₹99.",
+    "productImage": "/image/userimg.png",
+    "productImageAlt": "Jewellers Masterclass",
+    "quote": "I have spent over a decade working directly with jewellery business owners. The strategies I share in this masterclass have helped 1000+ businesses scale. Similar business consulting costs ₹15,000–₹25,000. You get the same value — in 4 hours, for just ₹99.",
+    "quoteAuthor": "- Arnav Patil, India's Leading Jewellery Business Coach",
+    "pricing": {
+      "originalLabel": "Value",
+      "originalPrice": "₹10,000",
+      "yourLabel": "Your price",
+      "yourPrice": "₹0"
+    },
+    "features": [
+      "Proven 5P formula to grow your jewellery business",
+      "Sales strategies to attract premium customers",
+      "Team building & delegation frameworks",
+      "Business systems & SOP implementation",
+      "Personalised growth roadmap for your showroom",
+      "Action plan you can implement from Day 1"
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Powerful Bonuses ",
+    "headingHighlight": "if you Join Live !",
+    "subtext": "Exclusive resources worth ₹8,999+ — yours FREE when you attend live",
+    "steps": [
+      {
+        "num": "01",
+        "emoji": "📊",
+        "title": "Jewellery Business Growth Assessment",
+        "sub": "Know where you stand",
+        "bg": "bg-purple-500/8",
+        "subColor": "text-purple-400"
+      },
+      {
+        "num": "02",
+        "emoji": "🧠",
+        "title": "7 Mindset Shifts of High Performance Jewellery Business Owners",
+        "sub": "Transform your thinking",
+        "bg": "bg-purple-500/8",
+        "subColor": "text-purple-400"
+      },
+      {
+        "num": "03",
+        "emoji": "📈",
+        "title": "The Business Owner Evolution Model",
+        "sub": "Your growth roadmap",
+        "bg": "bg-purple-500/8",
+        "subColor": "text-purple-400"
+      },
+      {
+        "num": "04",
+        "emoji": "🚀",
+        "title": "The Business Freedom Readiness Assessment",
+        "sub": "Unlock true freedom",
+        "bg": "bg-purple-500/8",
+        "subColor": "text-purple-400"
+      }
+    ]
+  },
+
+  "guideBio": {
+    "heading": "Meet Your Mentor",
+    "image": "https://cdn.jsdelivr.net/gh/richsyssol/website-assets@main/mr_arnav_patil.jpeg",
+    "imageAlt": "Arnav Patil",
+    "name": "Arnav Patil",
+    "title": "India's Leading Business Strategist",
+    "bio": [
+      "For over a decade, Mr. Arnav Patil has been helping business owners transform traditional businesses into scalable and system-driven enterprises.",
+      "He has empowered entrepreneurs with proven strategies for business growth, automation, branding, team management, and profit scaling.",
+      ""
+    ],
+    "stats": [
+      { "value": "1500+",    "label": "Businesses scaled"        },
+      { "value": "35+",      "label": "Business Sectors covered" },
+      { "value": "1,00,000+","label": "People trained"           }
+    ]
+  },
+
+  "faq": {
+    "heading": "Frequently Asked",
+    "headingHighlight": "Questions",
+    "subtext": "Everything you need to know before joining",
+    "items": [
+      {
+        "q": "Who is this masterclass for?",
+        "a": "This masterclass is specifically designed for jewellery business owners, showroom managers, and aspiring jewellers who want to scale their business, build strong teams, and create systems that run without the owner being present at all times."
+      },
+      {
+        "q": "How is this different from other business seminars?",
+        "a": "Most seminars give generic theory with no industry-specific application. This masterclass is 100% focused on the jewellery industry — every strategy, system, and framework is built specifically for jewellery business owners. You leave with an actionable plan, not just notes."
+      },
+      {
+        "q": "What will I learn in 4 hours?",
+        "a": "You will learn Arnav Sir's proven 5P formula, sales strategies to attract premium customers, team building frameworks, business systems & SOPs, and get a personalised growth roadmap for your showroom — all in one powerful session."
+      },
+      {
+        "q": "I have a small jewellery shop. Is this still useful for me?",
+        "a": "Absolutely. Whether you run a small family jewellery shop or a large multi-location showroom, the strategies taught in this masterclass are scalable and applicable at every stage of business growth."
+      },
+      {
+        "q": "I have been in the jewellery business for years. Will I still learn something new?",
+        "a": "Yes! Most experienced jewellery business owners find this session the most eye-opening. Arnav Sir brings fresh perspectives on systems, delegation, and growth that even veteran business owners rarely implement."
+      },
+      {
+        "q": "What if I miss the session?",
+        "a": "We recommend attending live for the full interactive experience. If you miss it, check our upcoming batch schedule and register for the next available session."
+      }
+    ]
+  },
+
+  "cta": {
+    "heading": "Scale Your Jewellery Business",
+    "headingHighlight": "Starting Today",
+    "subtext": "Join",
+    "subtextHighlight": "1,000+ Jewellery Business Owners",
+    "subtextEnd": "who have already transformed their businesses with Arnav Sir's proven 5P formula.",
+    "cta": "Register Now for just Rs. 99/-"
+  },
+
+  "footer": {
+    "copyright": "Arnav Patil © 2026 | All Rights Reserved",
+    "tagline": ""
+  },
+
+  "registerModal": {
+    "badge": "🚀 Live Jewellers Masterclass — Limited Seats",
+    "heading": "Register for the",
+    "headingHighlight": "Jewellers Masterclass",
+    "subtext": "Get your personalised business growth plan in 4 hours",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "phoneLabel": "WhatsApp Number",
+    "phonePrefix": "+91",
+    "phonePlaceholder": "10-digit mobile number",
+    "submitLabel": "Register Now for just Rs. 99/- →",
+    "loadingLabel": "Registering…",
+    "trustLine": "✓ Secure Payment • ✓ Session details via WhatsApp • ✓ Limited Seats",
+    "phoneError": "Please enter a valid 10-digit WhatsApp number.",
+    "success": {
+      "heading": "You're In! 🎉",
+      "message": "You'll receive your session details on WhatsApp before the masterclass starts.",
+      "nextStepsTitle": "📋 What's next?",
+      "nextSteps": [
+        "Check WhatsApp for a confirmation message",
+        "Save our number so the session details aren't missed",
+        "Block 4 hours on your calendar for the masterclass"
+      ],
+      "closeLabel": "See You at the Masterclass 🚀"
+    }
+  }
+}
