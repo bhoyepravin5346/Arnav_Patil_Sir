@@ -92,7 +92,7 @@ export default function BookingModal() {
           <X size={20} />
         </button>
         <h2 id="booking-title" className="pr-8 text-xl font-bold text-ink">Fill in Your Details</h2>
-        <p className="mt-1 text-sm text-muted">{booking.caption} • {booking.price}</p>
+        <p className="mt-1 text-sm text-muted">Booking fee: {booking.price}</p>
 
         <form onSubmit={onSubmit} className="mt-5 space-y-3">
           {fields.map((f) => (
@@ -105,7 +105,7 @@ export default function BookingModal() {
                 inputMode={f.type === 'tel' ? 'numeric' : undefined}
                 value={form[f.name]}
                 onChange={onChange}
-                className="mt-1 w-full rounded-xl border border-ink/15 bg-page px-4 py-3 text-base font-normal outline-none focus:border-orange focus:ring-2 focus:ring-orange/30"
+                className="mt-1 w-full rounded-xl border border-ink/15 bg-page px-4 py-3 text-base font-normal outline-none focus:border-mango focus:ring-2 focus:ring-mango/30"
               />
             </label>
           ))}
@@ -114,7 +114,7 @@ export default function BookingModal() {
               {status.message}
             </p>
           )}
-          <button type="submit" disabled={status.type === 'loading'} className="btn-orange w-full py-4 text-base font-extrabold disabled:opacity-60">
+          <button type="submit" disabled={status.type === 'loading'} className="btn-mango w-full py-4 text-base font-extrabold disabled:opacity-60">
             {status.type === 'loading' ? 'Please wait…' : `Continue to Pay ${booking.price}`}
           </button>
         </form>

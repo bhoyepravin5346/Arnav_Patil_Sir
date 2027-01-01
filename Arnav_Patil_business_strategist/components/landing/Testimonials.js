@@ -52,7 +52,7 @@ export default function Testimonials() {
   };
 
   return (
-    <section className="px-4 py-12 md:py-20">
+    <section className="px-4 py-6 md:py-14">
       <div className="mx-auto max-w-5xl">
         <SectionHeading eyebrow={t.eyebrow} title={t.heading} subtext={t.subtext} />
 
@@ -67,7 +67,7 @@ export default function Testimonials() {
           {t.items.map((item) => (
             <li
               key={item.video}
-              className="w-[80%] max-w-[320px] shrink-0 snap-center bg-panel rounded-3xl p-3 md:w-[calc((100%-2rem)/3)] md:max-w-none"
+              className="w-[68%] max-w-[270px] shrink-0 snap-center bg-panel rounded-2xl p-2 md:w-[calc((100%-2rem)/3)] md:max-w-none"
             >
               <video
                 src={`${item.video}#t=0.1`}
@@ -77,25 +77,25 @@ export default function Testimonials() {
                 onPlay={onPlay}
                 onPause={onStop}
                 onEnded={onStop}
-                className="aspect-[9/16] w-full rounded-2xl bg-black object-contain"
+                className="aspect-[9/16] w-full rounded-xl bg-black object-contain"
               />
-              <p className="mt-3 px-1 text-base font-bold text-white">{item.name}</p>
+              <p className="mt-2 px-1 text-sm font-bold text-white">{item.name}</p>
               {item.location && <p className="px-1 text-sm text-white/55">{item.location}</p>}
             </li>
           ))}
         </ul>
 
         <div className="md:hidden">
-          <div className="mt-3 flex justify-center">
+          <div className="mt-1 flex justify-center">
             {t.items.map((item, i) => (
               <button
                 key={item.video}
                 type="button"
                 onClick={() => { hold(); goTo(i); }}
                 aria-label={`Show testimonial ${i + 1}`}
-                className="px-1 py-3"
+                className="px-1 py-2"
               >
-                <span className={`block h-2 rounded-full transition-all ${i === index ? 'w-6 bg-orange' : 'w-2 bg-ink/15'}`} />
+                <span className={`block h-2 rounded-full transition-all ${i === index ? 'w-6 bg-mango' : 'w-2 bg-ink/15'}`} />
               </button>
             ))}
           </div>

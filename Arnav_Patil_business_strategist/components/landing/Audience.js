@@ -7,19 +7,21 @@ const icons = { user: User, users: Users, workflow: Workflow, trending: Trending
 
 export default function Audience() {
   return (
-    <section className="bg-hero px-4 py-12 md:py-20">
+    <section className="bg-hero px-4 pb-8 pt-3 md:pb-14 md:pt-6">
       <div className="mx-auto max-w-5xl">
         <SectionHeading dark eyebrow={audience.eyebrow} title={audience.heading} subtext={audience.subtext} />
-        <ul className="grid gap-4 md:grid-cols-2">
+        <ul className="grid gap-2.5 md:grid-cols-2 md:gap-3">
           {audience.items.map(({ icon, title, text }) => {
             const Icon = icons[icon];
             return (
-              <li key={title} className="rounded-[20px] border border-white/10 bg-white/5 p-5 sm:p-6">
-                <span className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-orange/15 text-orange">
-                  <Icon size={22} />
+              <li key={title} className="flex gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-mango/15 text-mango">
+                  <Icon size={18} />
                 </span>
-                <h3 className="text-[17px] font-bold leading-snug text-white">{title}</h3>
-                <p className="mt-2 text-[15px] leading-7 text-white/60">{text}</p>
+                <div>
+                  <h3 className="text-sm font-bold leading-5 text-white">{title}</h3>
+                  <p className="mt-1 text-[13px] leading-5 text-white/65">{text}</p>
+                </div>
               </li>
             );
           })}

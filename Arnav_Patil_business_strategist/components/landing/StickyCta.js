@@ -1,39 +1,32 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { ChevronRight } from 'lucide-react';
 import data from '@/data/landing.json';
 import { openBooking } from './BookButton';
 
 const { booking } = data;
 
-/* Bottom bar, shown after the hero CTA until the final CTA comes into view. */
+/* Booking bar, always fixed to the bottom of the screen. */
 export default function StickyCta() {
-  const [show, setShow] = useState(false);
-
-  useEffect(() => {
-    const check = () => {
-      const hero = document.getElementById('hero-cta').getBoundingClientRect();
-      const final = document.getElementById('final-cta').getBoundingClientRect();
-      const finalOnScreen = final.top < window.innerHeight && final.bottom > 0;
-      setShow(hero.bottom < 0 && !finalOnScreen);
-    };
-    check();
-    window.addEventListener('scroll', check, { passive: true });
-    window.addEventListener('resize', check);
-    return () => {
-      window.removeEventListener('scroll', check);
-      window.removeEventListener('resize', check);
-    };
-  }, []);
-
-  if (!show) return null;
-
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#0b0907]/95 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur">
-      <div className="mx-auto flex max-w-3xl items-center justify-center gap-6">
-        <p className="hidden text-sm font-medium text-white/75 md:block">{booking.caption}</p>
-        <button type="button" onClick={openBooking} className="btn-orange w-full px-6 py-3 text-[15px] font-extrabold md:w-auto">
-          Book Strategic Call • {booking.price}
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-mango/30 bg-[#2a1103]/95 pl-4 pr-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-10px_30px_rgba(0,0,0,0.25)] backdrop-blur">
+      <div className="mx-auto flex w-full max-w-xl items-center justify-between gap-2">
+        <div className="min-w-0">
+          <p className="flex items-center gap-2 whitespace-nowrap text-[clamp(11px,3.5vw,14px)] font-extrabold uppercase tracking-wide text-sun">
+            <span className="live-dot shrink-0 motion-safe:animate-pulse" aria-hidden />
+            {booking.barTitle}
+          </p>
+          <p className="mt-0.5 text-xs text-white/70">
+            Call fee <span className="font-bold text-white">{booking.price}</span>
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={openBooking}
+          className="btn-mango btn-shine flex shrink-0 items-center gap-1 whitespace-nowrap px-[clamp(12px,3.5vw,20px)] py-3 text-[clamp(12px,3.6vw,14px)] font-extrabold"
+        >
+          Claim Your Call
+          <ChevronRight size={18} className="motion-safe:animate-[nudge_1.2s_ease-in-out_infinite]" aria-hidden />
         </button>
       </div>
     </div>

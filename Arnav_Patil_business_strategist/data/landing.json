@@ -3,9 +3,9 @@
     "price": "₹999",
     "paymentUrl": "",
     "leadEndpoint": "",
+    "barTitle": "Limited Slots",
     "buttonLabel": "BOOK YOUR ONE-TO-ONE STRATEGIC CALL",
-    "buttonSub": "AT ₹999 | LIMITED SLOTS AVAILABLE",
-    "caption": "One-to-One Strategic Call with Arnav Patil Sir"
+    "buttonSub": "AT ₹999 | LIMITED SLOTS ONLY"
   },
   "hero": {
     "logo": "/logo/mr_arnav_patil.png",
@@ -14,7 +14,8 @@
     "headingHighlight": "Jewellery Business",
     "headingEnd": "आज भी पूरी तरह आप पर निर्भर है?",
     "subtext": "आइए Arnav Patil Sir के साथ मिलकर Discover करें आपके Jewellery Business को एक Strong, Structured और Growth-Oriented Business बनाने की सही Strategic Direction.",
-    "videoNote": "Strategic Call बुक करने से पहले यह वीडियो अंत तक ज़रूर देखें।",
+    "videoNoteLine1": "Strategic Call बुक करने से पहले",
+    "videoNoteLine2": "यह वीडियो अंत तक ज़रूर देखें।",
     "vsl": {
       "src": "",
       "poster": ""
@@ -49,7 +50,11 @@
         "label": "Combined Social Media Following"
       }
     ],
-    "highlight": "He has trained and developed some of the most reputed jewellery businesses across India and Asia Pacific."
+    "highlight": [
+      "He has trained and developed some of",
+      "the most reputed jewellery businesses",
+      "across India and Asia Pacific."
+    ]
   },
   "audience": {
     "eyebrow": "Who Is This For?",
@@ -80,7 +85,7 @@
   },
   "testimonials": {
     "eyebrow": "Real Experiences • Real Businesses",
-    "heading": "Hear It From Jewellery Business Owners",
+    "heading": "Hear it From Jewellery\nBusiness Owners",
     "subtext": "जानिए Jewellery Business Owners का अनुभव, जिन्होंने Arnav Patil Sir के साथ काम किया और अपने Business में नई दिशा की ओर कदम बढ़ाया।",
     "swipeHint": "Swipe to watch more client experiences →",
     "items": [
@@ -123,13 +128,14 @@
         "text": "हमारी Team आपसे Contact करेगी और आपकी One-to-One Call का Schedule तय करेगी।"
       }
     ],
-    "finalHeading": "Ready to Take Your Jewellery Business to the Next Level?",
+    "finalHeading": "Ready to Take Your Jewellery Business",
+    "finalHighlight": "to the Next Level?",
+    "offerDeadline": "",
     "finalSubtext": "अब अपने Business के लिए सही Strategic Direction लेने का कदम उठाइए।"
   },
   "footer": {
     "copyright": "Arnav Patil © 2027 | All Rights Reserved"
   },
-  "topBar": "One-to-One Strategic Call • ₹999 • Limited slots available",
   "faq": {
     "eyebrow": "FAQ",
     "heading": "Got questions?",

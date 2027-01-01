@@ -12,7 +12,7 @@ export const metadata = {
   icons: { icon: '/logo/mr_arnav_patil.png', apple: '/logo/mr_arnav_patil.png' },
 };
 
-export const viewport = { themeColor: '#0b0907' };
+export const viewport = { themeColor: '#2a1103' };
 
 export default function RootLayout({ children }) {
   return (

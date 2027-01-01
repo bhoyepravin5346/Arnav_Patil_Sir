@@ -2,7 +2,6 @@ import Image from 'next/image';
 import { Play } from 'lucide-react';
 import data from '@/data/landing.json';
 import BookButton from './BookButton';
-import { Eyebrow } from './ui';
 
 const { hero } = data;
 
@@ -13,7 +12,7 @@ function Vsl() {
   if (!src) {
     return (
       <div className={`${frame} flex flex-col items-center justify-center gap-3 text-white`}>
-        <span className="flex h-14 w-14 items-center justify-center btn-orange">
+        <span className="flex h-14 w-14 items-center justify-center btn-mango">
           <Play size={24} fill="currentColor" className="ml-1" />
         </span>
         <span className="text-sm font-semibold tracking-wide">VIDEO COMING SOON</span>
@@ -33,9 +32,17 @@ function Vsl() {
 }
 
 export default function Hero() {
+
   return (
     <section className="bg-hero px-4 text-white pb-12 pt-5 md:pb-20 md:pt-8">
       <div className="mx-auto max-w-3xl text-center">
+        <div className="mb-4">
+          <span className="badge-glow">
+            <span className="live-dot shrink-0" aria-hidden />
+            {hero.badge}
+          </span>
+        </div>
+
         <div className="mx-auto mb-4 w-52 overflow-hidden rounded-3xl bg-white shadow-[0_10px_30px_rgba(0,0,0,0.35)] sm:w-64">
           <Image
             src={hero.logo}
@@ -48,25 +55,30 @@ export default function Hero() {
           />
         </div>
 
-        <Eyebrow dark>{hero.badge}</Eyebrow>
-
         <h1 className="mt-5 text-[1.9rem] font-extrabold leading-[1.35] tracking-tight text-white sm:text-4xl md:text-5xl md:leading-[1.3]">
-          {hero.headingStart} <span className="text-orange-gradient">{hero.headingHighlight}</span> {hero.headingEnd}
+          {hero.headingStart} <span className="text-mango-gradient">{hero.headingHighlight}</span> {hero.headingEnd}
         </h1>
 
         <p className="mx-auto mt-4 max-w-xl text-[15px] leading-7 text-white/70 sm:text-base">{hero.subtext}</p>
 
-        <p className="mx-auto mb-4 mt-8 flex max-w-xl items-start gap-2.5 border-t border-white/10 pt-6 text-left text-[15px] font-semibold leading-7 text-white sm:justify-center sm:text-center">
-          <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-orange text-white">
-            <Play size={10} fill="currentColor" />
+        <div className="mx-auto mb-4 mt-8 flex max-w-xl items-center justify-center gap-3 border-t border-white/10 pt-6">
+          <span className="relative flex h-10 w-10 shrink-0 items-center justify-center">
+            <span className="absolute inset-0 rounded-full bg-mango/50 motion-safe:animate-ping" aria-hidden />
+            <span className="relative flex h-full w-full items-center justify-center rounded-full bg-mango text-night">
+              <Play size={16} fill="currentColor" className="ml-0.5" />
+            </span>
           </span>
-          {hero.videoNote}
-        </p>
+          {/* Play button on the left, the sentence on two lines beside it */}
+          <p className="text-left text-[clamp(14px,4.5vw,22px)] font-bold leading-7 text-white">
+            <span className="block whitespace-nowrap">{hero.videoNoteLine1}</span>
+            <span className="block whitespace-nowrap text-sun">{hero.videoNoteLine2}</span>
+          </p>
+        </div>
 
         <Vsl />
 
         <div className="mt-6">
-          <BookButton id="hero-cta" dark />
+          <BookButton id="hero-cta" />
         </div>
       </div>
     </section>

@@ -13,7 +13,7 @@ export default function Faq() {
             <details key={item.q} className="group rounded-2xl border border-ink/10 bg-white px-5 py-4">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-bold text-ink [&::-webkit-details-marker]:hidden">
                 {item.q}
-                <span className="text-xl font-normal text-orange transition-transform group-open:rotate-45" aria-hidden>+</span>
+                <span className="text-xl font-normal text-mango-deep transition-transform group-open:rotate-45" aria-hidden>+</span>
               </summary>
               <p className="mt-3 text-[15px] leading-7 text-muted">{item.a}</p>
             </details>
