@@ -1,0 +1,155 @@
+{
+  "booking": {
+    "price": "₹999",
+    "paymentUrl": "",
+    "leadEndpoint": "",
+    "buttonLabel": "BOOK YOUR ONE-TO-ONE STRATEGIC CALL",
+    "buttonSub": "AT ₹999 | LIMITED SLOTS AVAILABLE",
+    "caption": "One-to-One Strategic Call with Arnav Patil Sir"
+  },
+  "hero": {
+    "logo": "/logo/mr_arnav_patil.png",
+    "badge": "For Jewellery Business Owners Looking for Growth",
+    "headingStart": "क्या आपका",
+    "headingHighlight": "Jewellery Business",
+    "headingEnd": "आज भी पूरी तरह आप पर निर्भर है?",
+    "subtext": "आइए Arnav Patil Sir के साथ मिलकर Discover करें आपके Jewellery Business को एक Strong, Structured और Growth-Oriented Business बनाने की सही Strategic Direction.",
+    "videoNote": "Strategic Call बुक करने से पहले यह वीडियो अंत तक ज़रूर देखें।",
+    "vsl": {
+      "src": "",
+      "poster": ""
+    }
+  },
+  "about": {
+    "eyebrow": "Meet Your Business Mentor",
+    "name": "Arnav Patil Sir",
+    "photo": "/image/arnav_patil_mentor.png",
+    "role": "Business Coach | Strategist | Consultant",
+    "intro": "एक दशक से अधिक समय से Traditional Businesses को Professional, System-Driven और Growth-Oriented Businesses में विकसित करने की दिशा में काम कर रहे हैं।",
+    "statsHeading": "Experience & Impact",
+    "stats": [
+      {
+        "value": "11+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "630+",
+        "label": "Jewellery Businesses Mentored"
+      },
+      {
+        "value": "735+",
+        "label": "Business Owners Trained"
+      },
+      {
+        "value": "7+",
+        "label": "Countries With Clients"
+      },
+      {
+        "value": "20,000+",
+        "label": "Combined Social Media Following"
+      }
+    ],
+    "highlight": "He has trained and developed some of the most reputed jewellery businesses across India and Asia Pacific."
+  },
+  "audience": {
+    "eyebrow": "Who Is This For?",
+    "heading": "यह Strategic Call आपके लिए है...",
+    "subtext": "अगर आप अपने Jewellery Business में इनमें से किसी भी Situation का सामना कर रहे हैं:",
+    "items": [
+      {
+        "icon": "user",
+        "title": "Your Business Still Depends on You",
+        "text": "आपके बिना Business की Daily Operations और Important Decisions आगे नहीं बढ़ पाते।"
+      },
+      {
+        "icon": "users",
+        "title": "You Want a Stronger Team",
+        "text": "आप चाहते हैं कि आपकी Team अधिक Responsibility ले और बेहतर तरीके से काम करे।"
+      },
+      {
+        "icon": "workflow",
+        "title": "You Need Better Systems",
+        "text": "आप चाहते हैं कि आपका Business बेहतर Systems और Structured Processes के साथ Operate करे।"
+      },
+      {
+        "icon": "trending",
+        "title": "You Are Ready for the Next Level",
+        "text": "आप Growth, Expansion और Long-Term Business Development के लिए Clear Strategic Direction चाहते हैं।"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Real Experiences • Real Businesses",
+    "heading": "Hear It From Jewellery Business Owners",
+    "subtext": "जानिए Jewellery Business Owners का अनुभव, जिन्होंने Arnav Patil Sir के साथ काम किया और अपने Business में नई दिशा की ओर कदम बढ़ाया।",
+    "swipeHint": "Swipe to watch more client experiences →",
+    "items": [
+      {
+        "video": "https://cdn.jsdelivr.net/gh/richsyssol/website-assets@main/miss_divya_chaudhari.mp4",
+        "name": "Miss Divya Chaudhari",
+        "location": ""
+      },
+      {
+        "video": "https://cdn.jsdelivr.net/gh/richsyssol/website-assets@main/mr_avinash_kharote.mp4",
+        "name": "Mr. Avinash Kharote",
+        "location": ""
+      },
+      {
+        "video": "https://cdn.jsdelivr.net/gh/richsyssol/website-assets@main/mr_rahul_dindorkar.mp4",
+        "name": "Mr. Rahul Dindorkar",
+        "location": ""
+      }
+    ]
+  },
+  "journey": {
+    "eyebrow": "Simple & Easy Process",
+    "heading": "Your Journey Starts Here",
+    "subtext": "Arnav Patil Sir के साथ अपनी One-to-One Strategic Call बुक करने के लिए इन 4 Steps को Follow करें।",
+    "steps": [
+      {
+        "title": "Watch the Video",
+        "text": "Strategic Call के बारे में पूरी जानकारी के लिए ऊपर दिया गया वीडियो देखें।"
+      },
+      {
+        "title": "Fill in Your Details",
+        "text": "अपना नाम, Contact Details और Jewellery Business की जरूरी जानकारी भरें।"
+      },
+      {
+        "title": "Complete Your Booking Payment",
+        "text": "₹999 की Booking Payment Complete करके अपनी Strategic Call Confirm करें।"
+      },
+      {
+        "title": "Schedule Your Strategic Call",
+        "text": "हमारी Team आपसे Contact करेगी और आपकी One-to-One Call का Schedule तय करेगी।"
+      }
+    ],
+    "finalHeading": "Ready to Take Your Jewellery Business to the Next Level?",
+    "finalSubtext": "अब अपने Business के लिए सही Strategic Direction लेने का कदम उठाइए।"
+  },
+  "footer": {
+    "copyright": "Arnav Patil © 2027 | All Rights Reserved"
+  },
+  "topBar": "One-to-One Strategic Call • ₹999 • Limited slots available",
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Got questions?",
+    "items": [
+      {
+        "q": "यह Strategic Call किसके लिए है?",
+        "a": "उन Jewellery Business Owners के लिए जो अपने Business को Strong, Structured और Growth-Oriented बनाना चाहते हैं।"
+      },
+      {
+        "q": "Strategic Call की Booking Fee कितनी है?",
+        "a": "Booking Payment ₹999 है।"
+      },
+      {
+        "q": "Call कैसे Book करें?",
+        "a": "अपनी Details भरें और ₹999 की Booking Payment Complete करें।"
+      },
+      {
+        "q": "Payment के बाद क्या होगा?",
+        "a": "हमारी Team आपसे Contact करेगी और आपकी One-to-One Call का Schedule तय करेगी।"
+      }
+    ]
+  }
+}
